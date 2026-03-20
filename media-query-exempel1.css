@@ -1,0 +1,64 @@
+body {
+    background: lightgray;
+    margin: 20px;
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+img {
+    max-width: 100%;
+}
+
+figure {
+    margin: 0;
+}
+
+@media screen and (min-width: 794px) {
+    body {
+        background: purple;
+        margin: 40px;
+        font-size: 20px;
+    }
+    h1 {
+        font-size: 40px;
+    }
+    h2 {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    body {
+        background: hotpink;
+        margin: 5px;
+        font-size: 16px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+    h2 {
+        font-size: 18px;
+    }
+}
+
+@media screen and (min-width: 1020px) {
+    body {
+        background: steelblue;
+        margin: 60px auto;
+        font-size: 22px;
+        max-width: 1000px;
+    }
+    h1 {
+        font-size: 48px;
+    }
+    h2 {
+        font-size: 34px;
+    }
+}
